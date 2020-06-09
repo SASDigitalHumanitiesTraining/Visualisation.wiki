@@ -32,7 +32,37 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Exercise
 
-1. Go to https://voyant-tools.org and click ...
+1. Go to https://voyant-tools.org.
+
+2. Go to the folder of Melville texts on the github repo at https://github.com/SASDigitalHumanitiesTraining/Visualisation/tree/master/datasets/melville_texts.
+
+3. We will divide into four groups:
+
+  - Group 1: Early Melville. Download (make sure to click on Raw before downloading) melville_typee.txt, melville_omoo.txt, and mardi.txt. Visualise in Voyant by clicking Upload.
+
+  - Group 2: Mid-career Melville. Download (make sure to click on Raw before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Visualise in Voyant by clicking Upload.
+
+  - Group 3: Melville the poet. Download (make sure to click on Raw before downloading) melville_battle-pieces.txt, melville_late-poems.txt. Visualise in Voyant by clicking Upload.
+
+  - Group 4: Melville's last work. Download (make sure to click on Raw before downloading) billy-budd.txt. Visualise in Voyant by clicking Upload.
+
+4. Each group should write up some initial impressions of what kinds of themes and ideas might be showing in these groups of texts.
+
+ - Did you edit the stop words list? (Did any stop words appear in the results?)
+
+ - What word trends did you find compelling?
+
+ - List and take note of three prominent word linkages (hint: use the Terms Berry feature).
+
+ - What collocates distinguished themselves in the text?
+
+ - Did keywords-in-context searches of high-frequency terms change your mind about themes and ideas?
+
+5. Export one of your visualisations to a URL and post the link to the Workshop Forum.
+
+6. Have a look now at this [visualisation](https://voyant-tools.org/?corpus=10cf4f479c5c71b68d21fe0d9de05353&panels=cirrus,reader,trends,summary,contexts) of all of the Melville texts. 
+
+  - Do the results surprise any of you, given your attention to a selection of texts before?
 
 ### Practical session 2: Tableau Public and Raw Graphs
 
