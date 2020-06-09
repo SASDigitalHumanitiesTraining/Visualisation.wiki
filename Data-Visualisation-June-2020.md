@@ -60,7 +60,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 5. Export your results (or one of your individual visualisations) to a URL and post the link to the Workshop Forum.
 
-6. Have a look now at this [visualisation](https://voyant-tools.org/?corpus=10cf4f479c5c71b68d21fe0d9de05353&panels=cirrus,reader,trends,summary,contexts) of all of the Melville texts. 
+6. Have a look now at this [visualisation](https://voyant-tools.org/?corpus=10cf4f479c5c71b68d21fe0d9de05353&panels=cirrus,reader,trends,summary,contexts) of **all** of Melville's texts. 
 
   - Do the results surprise any of you, given your attention to a selection of texts before?
 
