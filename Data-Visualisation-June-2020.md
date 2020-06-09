@@ -30,7 +30,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
   - [Stefan Sinclair’s tool overview](https://www.youtube.com/watch?v=3u-zDUvW3dQ).
   - [Sunoikisis video on visualisation (starting at 35:30)](https://youtu.be/KGtFcNQndog?t=2130).
 - Miriam Posner's quick [Voyant tutorial](https://github.com/miriamposner/voyant-workshop/blob/master/investigating-texts-with-voyant.md).
-- Background on text analysis: [download this slideshow](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/What%20is%20text%20analysis.pptx.pdf).
+- For some background on text analysis and quantitative methods underlying the visualisations, [download this slideshow](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/What%20is%20text%20analysis.pptx.pdf).
 
 #### Exercise
 
