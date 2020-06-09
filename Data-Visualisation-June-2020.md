@@ -38,11 +38,11 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 3. We will divide into four groups:
 
-  - Group 1: Early Melville. Download (make sure to click on the Raw button before downloading) melville_typee.txt, melville_omoo.txt, and mardi.txt. Visualise in Voyant by clicking Upload.
+  - Group 1: Early Melville. Download (make sure to click on the Raw button before downloading) melville_typee.txt, melville_omoo.txt, and mardi.txt. Navigate to the folder in which you downloaded the texts; the folder, hold down the command or Windows button to select all three texts. Visualise in Voyant by clicking Upload.
 
-  - Group 2: Mid-career Melville. Download (make sure to click on the Raw button before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Visualise in Voyant by clicking Upload.
+  - Group 2: Mid-career Melville. Download (make sure to click on the Raw button before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Navigate to the folder in which you downloaded the texts; the folder, hold down the command or Windows button to select all three texts. Visualise in Voyant by clicking Upload.
 
-  - Group 3: Melville the poet. Download (make sure to click on the Raw button before downloading) melville_battle-pieces.txt, melville_late-poems.txt. Visualise in Voyant by clicking Upload.
+  - Group 3: Melville the poet. Download (make sure to click on the Raw button before downloading) melville_battle-pieces.txt, melville_late-poems.txt. Navigate to the folder in which you downloaded the texts; the folder, hold down the command or Windows button to select all three texts. Visualise in Voyant by clicking Upload.
 
   - Group 4: Melville's last work. Download (make sure to click on the Raw button before downloading) billy-budd.txt. Visualise in Voyant by clicking Upload.
 
