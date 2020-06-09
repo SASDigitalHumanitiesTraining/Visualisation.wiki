@@ -52,7 +52,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
  - What word trends did you find compelling?
 
- - List and take note of three prominent word linkages (hint: use the Terms Berry feature).
+ - List and take note of three prominent word linkages (hint: use the Links and/or Terms Berry feature).
 
  - What collocates distinguished themselves in the text?
 
