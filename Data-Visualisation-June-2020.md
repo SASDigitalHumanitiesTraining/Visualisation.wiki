@@ -17,6 +17,8 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 * Johanna Drucker (2011). “Humanities Approaches to Graphical Display,” _Digital Humanities Quarterly_ (2011). Available: <http://digitalhumanities.org/dhq/vol/5/1/000091/000091.html>
 * Risam, R. (2019). “Beyond the Migrant ‘Problem’: Visualizing Global Migration.” _Television & New Media_ 20(6), 566–580. Abstract: <https://doi.org/10.1177/1527476419857679>
 
+#### Example visualisations
+
 #### Discussion questions
 
 1. …
