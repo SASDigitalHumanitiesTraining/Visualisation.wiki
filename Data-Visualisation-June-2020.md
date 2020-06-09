@@ -25,7 +25,11 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Tutorials
 
-* …
+* Voyant Videos
+[Stefan Sinclair’s overview](https://www.youtube.com/watch?v=3u-zDUvW3dQ).
+
+[Sunoikisis video (starting at 35:30)](https://youtu.be/KGtFcNQndog?t=2130).
+
 
 #### Exercise
 
