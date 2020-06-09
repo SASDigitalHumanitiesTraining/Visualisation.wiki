@@ -30,7 +30,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Exercise
 
-1. …
+1. Go to https://voyant-tools.org and click ...
 
 ### Practical session 2: Tableau Public and Raw Graphs
 
