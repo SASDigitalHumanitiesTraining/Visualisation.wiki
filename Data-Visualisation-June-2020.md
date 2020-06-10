@@ -19,7 +19,16 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Example visualisations
 
-1. …
+1. [History of the Atlantic slave trade](http://www.slate.com/articles/life/the_history_of_american_slavery/2015/06/animated_interactive_of_the_history_of_the_atlantic_slave_trade.html) from _Slate_.
+1. [W.E.B. Du Bois Paris Exposition](https://miro.medium.com/max/6556/1*TMarrbtCGIyrdG4Qct2RFg.png)
+1. [Mona Chalabi museum demographics](https://www.theguardian.com/news/datablog/2019/may/21/museum-art-collections-study-very-male-very-white)
+1. [Ages at Death in Roman Cyrenaica](https://docs.google.com/spreadsheets/d/1ezs-pHWMPj7Ver3xoiV8fKEbtLJORpWRs2_toJOzu8I)
+1. [ClimateSpiral (by Robert Rohde)](https://twitter.com/RARohde/status/982558210770067456)
+1. [Pepsi Rebrand (2008)](https://twitter.com/AndrewM_Webb/status/1245493805530451968) (see whole Twitter thread)
+1. [US Airforce Cross Domain Escalation](https://twitter.com/OperatorMaid/status/1245154580054319105) (see Twitter thread)
+1. Election leaflets from [LibDems](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/libdem.jpg) and [Conservatives](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/conleafet.jpg).
+
+1. [Niger maize prices at market](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/Niger%20maize%20prices%20at%20market.png)
 
 #### Discussion questions
 
