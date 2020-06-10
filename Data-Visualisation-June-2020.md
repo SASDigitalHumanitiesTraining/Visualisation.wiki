@@ -32,7 +32,10 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Discussion questions
 
-1. …
+1. What cognitive and/or affective effect does this visualization have on you as a viewer/reader?
+2. How do you think that effect differs from reading the same data in other forms (e.g. as text or in a spreadsheet)?
+3. Can you imagine other ways this data could be visualised that would be more/less effective?
+4. What do you imagine is the intent of the creator of the visualisation by presenting the data in this way?
 
 ### Practical session 1: Voyant Tools
 
