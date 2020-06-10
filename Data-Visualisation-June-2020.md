@@ -19,6 +19,8 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Example visualisations
 
+1. …
+
 #### Discussion questions
 
 1. …
@@ -35,7 +37,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 #### Exercise
 
 1. In one tab, go to https://voyant-tools.org.
-2. In another tab, open the folder of Melville texts on the github repo at https://github.com/SASDigitalHumanitiesTraining/Visualisation/tree/master/datasets/melville_texts.
+2. In another tab, open the folder of [Melville texts](https://github.com/SASDigitalHumanitiesTraining/Visualisation/tree/master/datasets/melville_texts) on the github repo.
 3. We will divide into four groups:
    1. Group 1: Early Melville. Download (make sure to click on the Raw button before downloading) melville_typee.txt, melville_omoo.txt, and mardi.txt. Navigate to the folder in which you downloaded the texts; the folder, hold down the command or Windows button to select all three texts. Visualise in Voyant by clicking Upload.
    1. Group 2: Mid-career Melville. Download (make sure to click on the Raw button before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Navigate to the folder in which you downloaded the texts; the folder, hold down the command or Windows button to select all three texts. Visualise in Voyant by clicking Upload.
