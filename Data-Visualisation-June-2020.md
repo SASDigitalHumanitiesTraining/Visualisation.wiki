@@ -69,8 +69,34 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Tutorials
 
-* …
+* [Tableau Basics for Beginners Video](https://youtu.be/jEgVto5QME8 )
+* [Tableau's own resources/tutorials](https://www.tableau.com/en-gb/support/help)
+* [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
+* [Michele Mauri's Rawgraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
+* [Rawgraph's reference guides](https://rawgraphs.io/learning/)
 
 #### Exercise
 
-1. …
+1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or Rawgraphs
+1. After watching/reading relevant tutorials, open the dataset on Tableau/Rawgraphs
+1. You may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/Rawgraphs tools
+1. Discuss and share with your group practice visualisations or questions about the dataset
+1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
+1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
+
+#### Groups and datasets
+* Group 1: 
+* Group 2:
+* Group 3:
+* Group 4:
+
+
+### Discussion questions for Exercise 1 and 2
+1. What were the advantages/limitations of these tools in relation to the types of visualisation you wanted to create?
+1. Did visualising your data using these tools make you think differently or reveal things that weren’t evident to you in CSV/text form?
+1. What challenges did you encounter with the datasets themselves and did you have to make any changes to the CSV/text files to produce more effective visualisations?
+1. How effective were these tools for visualising complex or ambiguous data? Was there anything you felt the visualisations you created obscured?
+1. Did others in your group tend to produce similar or very different visualisations, and why do you think this is?
+1. How could you reconceive of your visualisation as capta?
+1. Is your visualisation representing/communicating only the results of the analysis by Voyant/Tableau, *or* communicating your own research and interpretation?
+
