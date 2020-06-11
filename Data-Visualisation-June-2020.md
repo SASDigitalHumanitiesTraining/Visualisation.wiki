@@ -65,21 +65,21 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 6. Have a look now at this [visualisation](https://voyant-tools.org/?corpus=10cf4f479c5c71b68d21fe0d9de05353&panels=cirrus,reader,trends,summary,contexts) of **all** of Melville's texts. 
    1. Do the results surprise any of you, given your attention to a selection of texts before?
 
-### Practical session 2: Tableau Public and Raw Graphs
+### Practical session 2: Tableau Public and RAWGraphs
 
 #### Tutorials
 
 * [Tableau Basics for Beginners Video](https://youtu.be/jEgVto5QME8 )
 * [Tableau's own resources/tutorials](https://www.tableau.com/en-gb/support/help)
 * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
-* [Michele Mauri's Rawgraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
-* [Rawgraph's reference guides](https://rawgraphs.io/learning/)
+* [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
+* [RAWGraph's reference guides](https://rawgraphs.io/learning/)
 
 #### Exercise
 
-1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or Rawgraphs
-1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/Rawgraphs
-1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/Rawgraphs tools
+1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or RAWGraphs
+1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs
+1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/RAWGraphs tools
 1. Discuss and share with your group practice visualisations or questions about the dataset
 1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
 1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
