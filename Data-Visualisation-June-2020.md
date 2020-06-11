@@ -78,8 +78,8 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 #### Exercise
 
 1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or Rawgraphs
-1. After watching/reading relevant tutorials, open the dataset on Tableau/Rawgraphs
-1. You may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/Rawgraphs tools
+1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/Rawgraphs
+1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/Rawgraphs tools
 1. Discuss and share with your group practice visualisations or questions about the dataset
 1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
 1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
