@@ -51,10 +51,10 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. In one tab, go to https://voyant-tools.org.
 2. In another tab, open the folder of [Melville texts](https://github.com/SASDigitalHumanitiesTraining/Visualisation/tree/master/datasets/melville_texts) on the github repo.
 3. We will divide into four groups:
-   1. Group 1: Early Melville. Download (make sure to click on the Raw button before downloading) melville_typee.txt, melville_omoo.txt, and melville_mardi.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select all three texts.)
-   1. Group 2: Mid-career Melville. Download (make sure to click on the Raw button before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select all three texts.)
-   1. Group 3: Melville the poet. Download (make sure to click on the Raw button before downloading) melville_battle-pieces.txt, melville_late-poems.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select both texts.)
-   1. Group 4: Melville's last work. Download (make sure to click on the Raw button before downloading) billy-budd.txt. Visualise in Voyant by clicking Upload.
+   1. Group 1: Early Melville. Download (make sure to click on the Raw button before downloading) melville_typee.txt, melville_omoo.txt, and melville_mardi.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select all three texts.) (Jessica, Joey, Sara)
+   1. Group 2: Mid-career Melville. Download (make sure to click on the Raw button before downloading) melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select all three texts.) (Ellis, Sarah, Colleen)
+   1. Group 3: Melville the poet. Download (make sure to click on the Raw button before downloading) melville_battle-pieces.txt, melville_late-poems.txt. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select both texts.) (Jordon, Kelly, Emma)
+   1. Group 4: Melville's last work. Download (make sure to click on the Raw button before downloading) billy-budd.txt. Visualise in Voyant by clicking Upload. (Carlo, Simona)
 4. Each group should write up some initial impressions of what kinds of themes and ideas might be showing in these groups of texts.
    1. Did you edit the stop words list? (Did you notice any stop words in the results?)
    1. What word trends did you find compelling?
@@ -86,10 +86,10 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
 
 #### Groups and datasets
-* Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
-* Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
-* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
-* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io
+* Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public (Carlo, Emma, Joey)
+* Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io (Ellis, Sara)
+* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public (Simona, Kelly, Sarah)
+* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io (Jessica, Colleen, Jordon)
 
 **Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
 
