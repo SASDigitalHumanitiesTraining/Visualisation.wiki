@@ -85,11 +85,17 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
 
 #### Groups and datasets
-* Group 1: 
-* Group 2:
-* Group 3:
-* Group 4:
+* Group 1: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
+* Group 2: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
+* Group 3: [Early women graduates of Royal Holloway](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
+* Group 4: [Early women graduates of Royal Holloway](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io
 
+**Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
+
+* [Recogito Anabasis annotations export](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/Anabasis-Recogito-annotations.csv)
+* [Roman Mithraea](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/Mithraea.csv)
+* [Ehrenberg Collection 3D scans](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/Ehrenberg%20Collection.csv)
+* [London street trees](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/datasets/london-street-trees-sample.csv) (sample)
 
 ### Discussion questions for Exercise 1 and 2
 1. What were the advantages/limitations of these tools in relation to the types of visualisation you wanted to create?
