@@ -87,8 +87,8 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 #### Groups and datasets
 * Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
 * Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
-* Group C: [Early women graduates of Royal Holloway](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
-* Group D: [Early women graduates of Royal Holloway](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io
+* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
+* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io
 
 **Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
 
