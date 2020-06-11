@@ -74,6 +74,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
 * [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
 * [RAWGraph's reference guides](https://rawgraphs.io/learning/)
+* Demo of visualising Twitter data in Tableau (password: SASTableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
 
 #### Exercise
 
