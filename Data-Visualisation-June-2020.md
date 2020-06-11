@@ -54,7 +54,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
    1. Group 1: Early Melville. Download melville_typee.txt, melville_omoo.txt, and melville_mardi.txt. (Jessica, Joey, Sara)
    1. Group 2: Mid-career Melville. Download melville_moby-dick.txt, melville_pierre.txt, and melville_confidence-man.txt. (Ellis, Sarah, Colleen)
    1. Group 3: Melville the poet. Download melville_battle-pieces.txt, melville_late-poems.txt. (Jordon, Kelly, Emma)
-   1. Group 4: Melville's last work. (Carlo, Simona)
+   1. Group 4: Melville's last work. Download billy-budd.txt (Carlo, Simona)
 4. Each group should write up some initial impressions of what kinds of themes and ideas might be showing in these groups of texts.
    1. Did you edit the stop words list? (Did you notice any stop words in the results?)
    1. What word trends did you find compelling?
