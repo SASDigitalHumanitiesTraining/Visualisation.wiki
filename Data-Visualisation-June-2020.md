@@ -110,4 +110,5 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 ### Further resources
 * [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
-* [Data Feminism, D'Ignzaio and Klein] (https://bookbook.pubpub.org/data-feminism)
+* [Data Feminism, D'Ignzaio and Klein]
+(https://bookbook.pubpub.org/data-feminism)
