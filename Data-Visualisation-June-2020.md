@@ -107,3 +107,6 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. How could you reconceive of your visualisation as capta?
 1. Is your visualisation representing/communicating only the results of the analysis by Voyant/Tableau, *or* communicating your own research and interpretation?
 
+### Further resources
+* [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
