@@ -111,3 +111,5 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 * [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * [Data Feminism, D'Ignzaio and Klein](https://bookbook.pubpub.org/data-feminism)
+* On geo-visualisation and GIS: [Isaksen on GIS (2016)](https://youtu.be/3jiKy1sj39w) and [Palladino&Seifried on GIS (2019)](https://youtu.be/tnToBmv4WIw) from Sunoikisis Digital Classics
+* On 3D visualisation: [Vitale on 3D Vis](https://youtu.be/w0f_a3Dk-wo) from 2016 Digital Classicist Seminar
