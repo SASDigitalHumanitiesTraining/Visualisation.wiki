@@ -10,6 +10,12 @@ Thank you for registering for the Data visualisation for Ancient and Modern Hist
 
 All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will involve the online versions of these tools. If you want a slightly more stable version of the tool (and to be prepared in case websites are down or similar) you may optionally install the desktop version of Voyant (https://github.com/sgsinclair/VoyantServer) and/or a 14-day free trial of Tableau (https://www.tableau.com/en-gb/products/desktop/download).
 
+## First session outline: 
+
+- Theory of Visualisation; discuss readings and example visualisations (30 min)
+
+- Introduce two exercises; plan as a group how they will work together (30 min)
+
 ### Discussion and theory
 
 #### Readings
@@ -34,12 +40,6 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 2. How do you think that effect differs from reading the same data in other forms (e.g. as text or in a spreadsheet)?
 3. Can you imagine other ways this data could be visualised that would be more/less effective?
 4. What do you imagine is the intent of the creator of the visualisation by presenting the data in this way?
-
-## First session outline: 
-
-- Theory of Visualisation; discuss readings and example visualisations (30 min)
-
-- Introduce two exercises; plan as a group how they will work together (30 min)
 
 ### Voyant Tools
 
