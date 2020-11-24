@@ -1,6 +1,6 @@
 ## Data visualisation for Ancient and Modern History, Languages and Literature
 
-<img alt="Data visualisation" src="https://symphony-live-new2.s3.amazonaws.com/CPnU9ajS2mlHRMabCShcmKQfdwUeu9lkfxZLbRLngihZwyy93izPpDoXX7ysub86/visualization.png" width="300" align="right"/>
+<img alt="Data visualisation" src="https://www.datavisualization.ch/wp-content/uploads/2009/10/datavis_on_googleearth_02.png" width="300" align="right"/>
 
 Tutors: Christopher Ohge and Naomi Wells
 
