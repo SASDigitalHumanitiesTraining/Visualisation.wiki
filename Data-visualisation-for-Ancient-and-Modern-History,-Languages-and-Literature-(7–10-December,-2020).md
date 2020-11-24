@@ -10,11 +10,47 @@ Thank you for registering for the Data visualisation for Ancient and Modern Hist
 
 All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will involve the online versions of these tools. If you want a slightly more stable version of the tool (and to be prepared in case websites are down or similar) you may optionally install the desktop version of Voyant (https://github.com/sgsinclair/VoyantServer) and/or a 14-day free trial of Tableau (https://www.tableau.com/en-gb/products/desktop/download).
 
-## First session: 
+### Discussion and theory
 
-Theory of Visualisation; discuss readings and example visualisations (30 min)
+#### Readings
 
-Introduce two exercises; plan as a group how they will work together (30 min)
+* Johanna Drucker (2011). “Humanities Approaches to Graphical Display,” _Digital Humanities Quarterly_ (2011). Available: <http://digitalhumanities.org/dhq/vol/5/1/000091/000091.html>
+* Risam, R. (2019). “Beyond the Migrant ‘Problem’: Visualizing Global Migration.” _Television & New Media_ 20(6), 566–580. Abstract: <https://doi.org/10.1177/1527476419857679>
+
+#### Example visualisations
+
+1. [History of the Atlantic slave trade](http://www.slate.com/articles/life/the_history_of_american_slavery/2015/06/animated_interactive_of_the_history_of_the_atlantic_slave_trade.html) from _Slate_.
+1. [W.E.B. Du Bois Paris Exposition](https://miro.medium.com/max/6556/1*TMarrbtCGIyrdG4Qct2RFg.png)
+1. [Mona Chalabi museum demographics](https://www.theguardian.com/news/datablog/2019/may/21/museum-art-collections-study-very-male-very-white)
+1. [Ages at Death in Roman Cyrenaica](https://docs.google.com/spreadsheets/d/1ezs-pHWMPj7Ver3xoiV8fKEbtLJORpWRs2_toJOzu8I)
+1. [ClimateSpiral (by Robert Rohde)](https://twitter.com/RARohde/status/982558210770067456)
+1. [Pepsi Rebrand (2008)](https://twitter.com/AndrewM_Webb/status/1245493805530451968) (see whole Twitter thread)
+1. [US Airforce Cross Domain Escalation](https://twitter.com/OperatorMaid/status/1245154580054319105) (see Twitter thread)
+1. Election leaflets from [LibDems](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/libdem.jpg) and [Conservatives](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/conleafet.jpg).
+
+#### Discussion questions
+
+1. What cognitive and/or affective effect does this visualization have on you as a viewer/reader?
+2. How do you think that effect differs from reading the same data in other forms (e.g. as text or in a spreadsheet)?
+3. Can you imagine other ways this data could be visualised that would be more/less effective?
+4. What do you imagine is the intent of the creator of the visualisation by presenting the data in this way?
+
+## First session outline: 
+
+- Theory of Visualisation; discuss readings and example visualisations (30 min)
+
+- Introduce two exercises; plan as a group how they will work together (30 min)
+
+### Voyant Tools
+
+#### Tutorials
+- Voyant Videos
+  - [Stefan Sinclair’s tool overview](https://www.youtube.com/watch?v=3u-zDUvW3dQ).
+  - [Sunoikisis video on visualisation by Aurélien Berra (starting at 35:30)](https://youtu.be/KGtFcNQndog?t=2130).
+- Miriam Posner's quick [Voyant tutorial](https://github.com/miriamposner/voyant-workshop/blob/master/investigating-texts-with-voyant.md).
+- For some background on text analysis and quantitative methods underlying the visualisations, [download this slideshow](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/What%20is%20text%20analysis.pptx.pdf).
+
+#### Exercise
 
 ## Second session:
 
