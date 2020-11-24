@@ -52,6 +52,9 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Exercise
 
+1. In one tab, go to https://voyant-tools.org.
+2. In another tab, open the folder of [Dickens texts](TBD).
+
 ### Practical session 2: Tableau Public and RAWGraphs
 
 #### Tutorials
@@ -64,8 +67,6 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 * Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
 
 #### Exercise
-
-1. 
 
 1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or RAWGraphs
 1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs
