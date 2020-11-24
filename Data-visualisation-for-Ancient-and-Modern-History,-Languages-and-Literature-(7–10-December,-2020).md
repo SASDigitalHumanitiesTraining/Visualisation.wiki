@@ -4,9 +4,9 @@
 
 Tutors: Christopher Ohge and Naomi Wells
 
-* This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. This event is targeted to research students and early career researchers, but all are welcome; booking is essential. Please commit to attending all three sessions. The workshop will involve sessions at 2-3pm on Wednesday June 10, Thursday June 11, and Thursday June 18, with individual and group work to be carried out in between.
+This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. This event is targeted to research students and early career researchers, but all are welcome; booking is essential. Please commit to attending all three sessions. The workshop will involve sessions at 2-3pm on Monday 7 December and Thursday 10 December, with individual and group work to be carried out in between.
 
-Thank you for registering for the Data visualisation for Ancient and Modern History, Languages and Literature workshop jointly run by the IMLR, IHR, IES and ICS at the University of London. This training will be offered over three separate short meetings at 2pm (UK time), on Wednesday and Thursday next week and the following Thursday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
+Thank you for registering for the Data visualisation for Ancient and Modern History, Languages and Literature workshop jointly run by the IMLR, IHR, IES and ICS at the University of London. This training will be offered over two separate seminars at 2pm (UK time), on Monday and Thursday. It is essential that you commit to attending both sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
 All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will involve the online versions of these tools. If you want a slightly more stable version of the tool (and to be prepared in case websites are down or similar) you may optionally install the desktop version of Voyant (https://github.com/sgsinclair/VoyantServer) and/or a 14-day free trial of Tableau (https://www.tableau.com/en-gb/products/desktop/download).
 
@@ -14,7 +14,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 - Theory of Visualisation; discuss readings and example visualisations (30 min)
 
-- Introduce two exercises; plan as a group how they will work together (30 min)
+- Introduce two exercises on Voyant and Tableau and RawGraphs; plan as a group how they will work together (30 min)
 
 ### Discussion and theory
 
@@ -52,10 +52,49 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 
 #### Exercise
 
+### Practical session 2: Tableau Public and RAWGraphs
+
+#### Tutorials
+
+* [Tableau Basics for Beginners Video](https://youtu.be/jEgVto5QME8 )
+* [Tableau's own resources/tutorials](https://www.tableau.com/en-gb/support/help)
+* [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
+* [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
+* [RAWGraph's reference guides](https://rawgraphs.io/learning/)
+* Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
+
+#### Exercise
+
+1. 
+
+1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or RAWGraphs
+1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs
+1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/RAWGraphs tools
+1. Discuss and share with your group practice visualisations or questions about the dataset
+1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
+1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
+
+#### Groups and datasets
+
+### Discussion questions for Exercise 1 and 2
+1. What were the advantages/limitations of these tools in relation to the types of visualisation you wanted to create?
+1. Did visualising your data using these tools make you think differently or reveal things that weren’t evident to you in CSV/text form?
+1. What challenges did you encounter with the datasets themselves and did you have to make any changes to the CSV/text files to produce more effective visualisations?
+1. How effective were these tools for visualising complex or ambiguous data? Was there anything you felt the visualisations you created obscured?
+1. Did others in your group tend to produce similar or very different visualisations, and why do you think this is?
+1. How could you reconceive of your visualisation as capta?
+1. Is your visualisation representing/communicating only the results of the analysis by Voyant/Tableau, *or* communicating your own research and interpretation?
+
+
 ## Second session:
 
 Discuss exercises 1 and 2
 
 Discuss how research 
 
-
+### Further resources
+* [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Data Feminism, D'Ignzaio and Klein](https://bookbook.pubpub.org/data-feminism)
+* On geo-visualisation and GIS: [Isaksen on GIS (2016)](https://youtu.be/3jiKy1sj39w) and [Palladino&Seifried on GIS (2019)](https://youtu.be/tnToBmv4WIw) from Sunoikisis Digital Classics
+* On 3D visualisation: [Vitale on 3D Vis](https://youtu.be/w0f_a3Dk-wo) from 2016 Digital Classicist Seminar
