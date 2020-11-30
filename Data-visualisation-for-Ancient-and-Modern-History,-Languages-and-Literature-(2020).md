@@ -4,7 +4,7 @@
 
 Tutors: Christopher Ohge and Naomi Wells
 
-Thank you for registering for the Data visualisation for Ancient and Modern History, Languages and Literature workshop jointly run by the IMLR, IHR, IES and ICS at the University of London. This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. The workshop will involve sessions at 2-3pm (GMT) on Monday 7 December and Thursday 10 December, with individual and group work to be carried out in between. It is essential that you commit to attending both sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
+This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. The workshop will involve sessions at 2-3.30pm (GMT) on Monday 7 December and Thursday 10 December, with individual and group work to be carried out in between. It is essential that you commit to attending both sessions, and to doing at least a couple of hours of preparation and group work between the sessions.
 
 All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will involve the online versions of these tools. If you want a slightly more stable version of the tool (and to be prepared in case websites are down or similar) you may optionally install the desktop version of Voyant (https://github.com/sgsinclair/VoyantServer) and/or a 14-day free trial of Tableau (https://www.tableau.com/en-gb/products/desktop/download).
 
@@ -40,8 +40,8 @@ Please read the two articles listed below and look at the example visualisations
 ## Preparation for Session 2
 Please complete both short practical activities in the groups assigned to you in session 1 and think about the discussion questions that will be further explored during the live session.
 
-Practical Activity 1
-### Practical Activity 2: Voyant Tools
+
+### Practical Activity 1: Voyant Tools
 
 #### Tutorials
 - Voyant Videos
@@ -72,15 +72,15 @@ Practical Activity 1
 1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs
 1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/RAWGraphs tools
 1. Discuss and share with your group practice visualisations or questions about the dataset
-1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
-1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in a new Issue
+1. As a group, aim to agree on 2-4 visualisations to present to the whole group
+1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in a new issue
 
 #### Groups and datasets [double-check]
 
-* Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
-* Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
-* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
-* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
+* Groups 1 and 5: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
+* Groups 2 and 6: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
+* Group 3 and 7: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
+* Group 4 and 8: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
 
 **Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
 
@@ -99,11 +99,6 @@ Practical Activity 1
 1. Is your visualisation representing/communicating only the results of the analysis by Voyant/Tableau, *or* communicating your own research and interpretation?
 
 
-## Second session:
-
-Discuss exercises 1 and 2
-
-Discuss how research 
 
 ### Further resources
 * [Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
