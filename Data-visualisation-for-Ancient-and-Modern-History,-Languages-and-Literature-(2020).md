@@ -4,17 +4,13 @@
 
 Tutors: Christopher Ohge and Naomi Wells
 
-This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. This event is targeted to research students and early career researchers, but all are welcome; booking is essential. Please commit to attending all three sessions. The workshop will involve sessions at 2-3pm on Monday 7 December and Thursday 10 December, with individual and group work to be carried out in between.
-
-Thank you for registering for the Data visualisation for Ancient and Modern History, Languages and Literature workshop jointly run by the IMLR, IHR, IES and ICS at the University of London. This training will be offered over two separate seminars at 2pm (UK time), on Monday and Thursday. It is essential that you commit to attending both sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
+Thank you for registering for the Data visualisation for Ancient and Modern History, Languages and Literature workshop jointly run by the IMLR, IHR, IES and ICS at the University of London. This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. The workshop will involve sessions at 2-3pm (GMT) on Monday 7 December and Thursday 10 December, with individual and group work to be carried out in between. It is essential that you commit to attending both sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
 All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will involve the online versions of these tools. If you want a slightly more stable version of the tool (and to be prepared in case websites are down or similar) you may optionally install the desktop version of Voyant (https://github.com/sgsinclair/VoyantServer) and/or a 14-day free trial of Tableau (https://www.tableau.com/en-gb/products/desktop/download).
 
-## First session outline: 
+## Preparation for Session 1
 
-- Theory of Visualisation; discuss readings and example visualisations (30 min)
-
-- Introduce two exercises on Voyant and Tableau and RawGraphs; plan as a group how they will work together (30 min)
+Please read the two articles listed below and look at the example visualisations, bearing in mind the discussion questions that will be further explored during the session.
 
 ### Discussion and theory
 
@@ -31,7 +27,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. [Ages at Death in Roman Cyrenaica](https://docs.google.com/spreadsheets/d/1ezs-pHWMPj7Ver3xoiV8fKEbtLJORpWRs2_toJOzu8I)
 1. [ClimateSpiral (by Robert Rohde)](https://twitter.com/RARohde/status/982558210770067456)
 1. [Pepsi Rebrand (2008)](https://twitter.com/AndrewM_Webb/status/1245493805530451968) (see whole Twitter thread)
-1. [Covid-19 UK press conferences slides (https://twitter.com/10DowningStreet/status/1322614557181960195 and https://twitter.com/HMGDepartments/status/1322797595048202240?s=20)
+1. Covid-19 UK press conferences slides (https://twitter.com/10DowningStreet/status/1322614557181960195 and https://twitter.com/HMGDepartments/status/1322797595048202240?s=20)
 1. Election leaflets from [LibDems](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/libdem.jpg) and [Conservatives](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/visualisations/conleafet.jpg).
 
 #### Discussion questions
@@ -41,7 +37,11 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 3. Can you imagine other ways this data could be visualised that would be more/less effective?
 4. What do you imagine is the intent of the creator of the visualisation by presenting the data in this way?
 
-### Voyant Tools
+## Preparation for Session 2
+Please complete both short practical activities in the groups assigned to you in session 1 and think about the discussion questions that will be further explored during the live session.
+
+Practical Activity 1
+### Practical Activity 2: Voyant Tools
 
 #### Tutorials
 - Voyant Videos
@@ -55,7 +55,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. In one tab, go to https://voyant-tools.org.
 2. In another tab, open the folder of [Dickens texts](TBD).
 
-### Practical session 2: Tableau Public and RAWGraphs
+### Practical Activity 2: Tableau Public and RAWGraphs
 
 #### Tutorials
 
@@ -64,7 +64,7 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 * [Miriam Posner's Tableau Public tutorial](http://miriamposner.com/classes/dh201w19/tutorials-guides/data-visualization/getting-started-with-tableau-public/)
 * [Michele Mauri's RAWGraphs introduction](https://www.youtube.com/watch?v=Yfac2CZJrP0)
 * [RAWGraph's reference guides](https://rawgraphs.io/learning/)
-* Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
+
 
 #### Exercise
 
@@ -73,14 +73,14 @@ All of the exercises involving Voyant Tools, Tableau Public and RawGraphs will i
 1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/RAWGraphs tools
 1. Discuss and share with your group practice visualisations or questions about the dataset
 1. As a group, aim to agree on 2-4 visualisations to present to the whole group at next week's sessions
-1. Particularly, in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to share image/vector files with the tutors to be added to the GitHub repository
+1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in a new Issue
 
 #### Groups and datasets [double-check]
 
-* Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public (Carlo, Emma, Joey)
-* Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io (Ellis, Sara)
-* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public (Simona, Kelly, Sarah)
-* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io (Jessica, Colleen, Jordon)
+* Group A: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
+* Group B: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
+* Group C: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
+* Group D: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
 
 **Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
 
@@ -106,7 +106,8 @@ Discuss exercises 1 and 2
 Discuss how research 
 
 ### Further resources
-* [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
 * [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * [Data Feminism, D'Ignzaio and Klein](https://bookbook.pubpub.org/data-feminism)
 * On geo-visualisation and GIS: [Isaksen on GIS (2016)](https://youtu.be/3jiKy1sj39w) and [Palladino&Seifried on GIS (2019)](https://youtu.be/tnToBmv4WIw) from Sunoikisis Digital Classics
