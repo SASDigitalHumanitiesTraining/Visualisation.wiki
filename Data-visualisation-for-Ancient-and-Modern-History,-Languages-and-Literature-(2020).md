@@ -101,7 +101,7 @@ Please complete both short practical activities in the groups assigned to you in
 
 
 ### Further resources
-* [Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294]
 * Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
 * [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * [Data Feminism, D'Ignzaio and Klein](https://bookbook.pubpub.org/data-feminism)
