@@ -48,7 +48,7 @@ Please complete both short practical activities in the groups assigned to you in
   - [Stefan Sinclair’s tool overview](https://www.youtube.com/watch?v=3u-zDUvW3dQ).
   - [Sunoikisis video on visualisation by Aurélien Berra (starting at 35:30)](https://youtu.be/KGtFcNQndog?t=2130).
 - Miriam Posner's quick [Voyant tutorial](https://github.com/miriamposner/voyant-workshop/blob/master/investigating-texts-with-voyant.md).
-- For some background on text analysis and quantitative methods underlying the visualisations, [download this slideshow](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/What%20is%20text%20analysis.pptx.pdf).
+- For some background on text analysis and quantitative methods underlying the visualisations, see this [lecture video](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ac813210-5a53-475a-b9e9-ac6700eef7e8) and [download this slideshow](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/What%20is%20text%20analysis.pptx.pdf).
 
 #### Exercise
 
