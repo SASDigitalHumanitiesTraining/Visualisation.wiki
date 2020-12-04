@@ -53,7 +53,7 @@ Please complete both short practical activities in the groups assigned to you in
 #### Exercise
 
 1. In one tab, go to https://voyant-tools.org.
-2. In another tab, open the folder of [Dickens texts](TBD).
+2. In another tab, open the folder of [George Eliot texts](TBD). (TBD)
 
 ### Practical Activity 2: Tableau Public and RAWGraphs
 
