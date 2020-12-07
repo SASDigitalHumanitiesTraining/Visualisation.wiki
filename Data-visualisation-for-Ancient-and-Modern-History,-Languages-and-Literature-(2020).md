@@ -66,8 +66,8 @@ Please complete both short practical activities in the groups assigned to you in
 - What collocates distinguished themselves in the text?
 - Did keywords-in-context searches of high-frequency terms change your mind about themes and ideas?
 5. Export your results (or one of your individual visualisations) to a URL and post the link to the Workshop Forum.
-6. Have a look now at this visualisation of all of Eliot's texts.
-- Do the results surprise any of you, given your attention to a selection of texts before? 
+6. Have a look now at [this visualisation](https://voyant-tools.org/?corpus=c6bc773110592af8aefbd375e712a386&panels=cirrus,reader,trends,summary,contexts) of all of Eliot's texts.
+- Given your attention to a selection of texts, do these results differ significantly? Is there any result in particular that surprises you? What questions could you post now that you have a broader view of Eliot's texts? 
 
 ### Practical Activity 2: Tableau Public and RAWGraphs
 
