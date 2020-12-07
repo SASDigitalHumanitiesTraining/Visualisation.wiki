@@ -82,12 +82,12 @@ Please complete both short practical activities in the groups assigned to you in
 
 #### Exercise
 
-1. You will be assigned a dataset as a group, and be instructed to work with either Tableau or RAWGraphs
-1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs
+1. You will be assigned a dataset as a group, and be instructed to work with either [Tableau](https://public.tableau.com/en-us/s/) or [RAWGraphs](https://rawgraphs.io/)
+1. After watching/reading relevant tutorials and familiarising yourself with the dataset in CSV form, open the dataset on Tableau/RAWgraphs (with RAWGraphs you can copy and paste the dataset directly, but with Tableau it is easier to 'Save Page As' a CSV file on your computer and open in Tableau)
 1. Although it will be useful to discuss initial reflections on the dataset with your group, you may find it easiest to try creating visualisations with your dataset individually as you familiarise yourself with the Tableau/RAWGraphs tools
 1. Discuss and share with your group practice visualisations or questions about the dataset
 1. As a group, aim to agree on 2-4 visualisations to present to the whole group
-1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in a new issue
+1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in your group's designated Issue.
 
 #### Groups and datasets
 
