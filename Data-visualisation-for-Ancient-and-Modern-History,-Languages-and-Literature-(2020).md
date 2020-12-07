@@ -89,12 +89,12 @@ Please complete both short practical activities in the groups assigned to you in
 1. As a group, aim to agree on 2-4 visualisations to present to the whole group
 1. Particularly in Tableau, there are many different ways to export or share your visualisations (e.g. you may want to experiment with creating a public dashboard) but for the purposes of this exercise, it will be easiest to post your image/vector files in a new issue
 
-#### Groups and datasets [double-check]
+#### Groups and datasets
 
-* Groups 1 and 5: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
-* Groups 2 and 6: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
-* Group 3 and 7: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
-* Group 4 and 8: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
+* Group 1: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
+* Group 2: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
+* Group 3: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
+* Group 4: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
 
 **Additional datasets to explore** (all incomplete or inconsistent for other reasons, but try to look at a couple of them and see what you can make of them)
 
