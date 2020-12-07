@@ -117,7 +117,7 @@ Please complete both short practical activities in the groups assigned to you in
 ### Further resources
 * Dombrowski, Q., 2020. Preparing Non-English Texts for Computational Analysis. Modern Languages Open, (1), p.45. DOI: http://doi.org/10.3828/mlo.v0i0.294
 * Demo of visualising Twitter data in Tableau (password: sastableau): [https://vimeo.com/428081857](https://vimeo.com/428081857)
-* [Palladio tutorials gathered by Digital Humanities at Stanford](https://github.com/SASDigitalHumanitiesTraining/Visualisation/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* [Palladio tutorials gathered by Digital Humanities at Stanford](http://hdlab.stanford.edu/palladio/help/)
 * [Data Feminism, D'Ignzaio and Klein](https://bookbook.pubpub.org/data-feminism)
 * On geo-visualisation and GIS: [Isaksen on GIS (2016)](https://youtu.be/3jiKy1sj39w) and [Palladino&Seifried on GIS (2019)](https://youtu.be/tnToBmv4WIw) from Sunoikisis Digital Classics
 * On 3D visualisation: [Vitale on 3D Vis](https://youtu.be/w0f_a3Dk-wo) from 2016 Digital Classicist Seminar
