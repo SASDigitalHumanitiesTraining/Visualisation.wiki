@@ -53,7 +53,21 @@ Please complete both short practical activities in the groups assigned to you in
 #### Exercise
 
 1. In one tab, go to https://voyant-tools.org.
-2. In another tab, open the folder of [George Eliot texts](TBD). (TBD)
+2. In another tab, open the folder of [George Eliot texts](https://github.com/SASDigitalHumanitiesTraining/Visualisation/tree/master/datasets/eliot_george_texts). When downloading, make sure to click on the Raw button before downloading. Visualise in Voyant by clicking Upload. (Navigate to the folder in which you downloaded the texts; in the folder, hold down the command or Windows button to select all three texts.)
+3. We will divide into four groups:
+- Group 1: Early Eliot--*Adam Bede* (1859), *Lifted Veil* (1859).
+- Group 2: *The Mill on the Floss* (1860), *Silas Marner* (1861). 
+- Group 3: *Romola* (1862–63), *Felix Holt, the Radical* (1866).
+- Group 4: Late Eliot--*Middlemarch* (1871–72) and *Daniel Deronda* (1876).
+4. Each group should write up some initial impressions of what kinds of themes and ideas might be showing in these groups of texts.
+- Did you edit the stop words list? (Did you notice any stop words in the results?)
+- What word trends did you find compelling?
+- List and take note of three prominent word linkages (hint: use the Links and/or Terms Berry feature).
+- What collocates distinguished themselves in the text?
+- Did keywords-in-context searches of high-frequency terms change your mind about themes and ideas?
+5. Export your results (or one of your individual visualisations) to a URL and post the link to the Workshop Forum.
+6. Have a look now at this visualisation of all of Eliot's texts.
+- Do the results surprise any of you, given your attention to a selection of texts before? 
 
 ### Practical Activity 2: Tableau Public and RAWGraphs
 
