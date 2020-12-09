@@ -91,8 +91,8 @@ Please complete both short practical activities in the groups assigned to you in
 
 #### Groups and datasets
 
-* Group 1: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public
-* Group 2: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io
+* Group 1: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using Tableau Public (try this new version of the dataset if you're having trouble getting Tableau to parse it: [Roman Amphitheaters 2](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/roman%20amphitheaters%202.csv)
+* Group 2: [Roman Amphitheaters](https://raw.githubusercontent.com/sfsheath/roman-amphitheaters/master/roman-amphitheaters.csv) using RawGraphs.io (try this new version of the dataset if you're having trouble getting RAWGraphs to parse it: [Roman Amphitheaters 2](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/Visualisation/master/datasets/roman%20amphitheaters%202.csv)
 * Group 3: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using Tableau Public
 * Group 4: [Early Women Graduates](https://github.com/SASDigitalHumanitiesTraining/Visualisation/raw/master/datasets/RHUL-early-graduates.csv) using RawGraphs.io 
 
